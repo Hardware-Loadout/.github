@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="banner.png" alt="Hardware Loadout" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="logo-mobile.svg">
+  <img src="logo.svg" alt="Hardware Loadout: a graphics card swaying on a parachute, drawn with characters" width="100%">
+</picture>
 
 <p align="center">
   <b>Which graphics card is worth your money?</b><br>
@@ -29,3 +30,6 @@ English or German.
 [YouTube](https://www.youtube.com/@Hardware-Loadout) gibt es Benchmarks, Preise und Preis-Leistung. Hier auf GitHub liegt
 das kostenlose Messprogramm dazu, die Anleitung steht in der
 [LIESMICH](https://github.com/Hardware-Loadout/FrameLoadout-Messtool/blob/main/LIESMICH.md).
+
+<sub>Props to [UNARO (rizk-dev)](https://github.com/rizk-dev): the animated ASCII terminal comes from there, and the logo above builds on
+[ascii-profile](https://github.com/rizk-dev/ascii-profile). Make one for your own profile with it.</sub>
